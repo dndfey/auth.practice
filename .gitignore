@@ -1,0 +1,6 @@
+# Local environment secrets 
+config/*.env*
+config/*.key
+
+#Local databases and data
+data/
